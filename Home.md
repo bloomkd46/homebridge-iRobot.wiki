@@ -73,15 +73,15 @@ Homebridge plugin to integrate iRobot Roombas into HomeKit
 ### Setup
 
 - [Installation](./Installation)
-- [Configuration](../../wiki/Configuration)
-- [Beta Version](../../wiki/Beta-Version)
-- [Node Version](../../wiki/Node-Version)
-- [Uninstallation](../../wiki/Uninstallation)
+- [Configuration](./Configuration)
+- [Beta Version](./Beta-Version)
+- [Node Version](./Node-Version)
+- [Uninstallation](./Uninstallation)
 
 ### Help/About
 
-- [Common Errors](../../wiki/Common-Errors)
-- [Support Request](../../issues/new/choose)
+- [Common Errors](./Common-Errors)
+- [Support Request](https://github.com/bloomkd46/homebridge-iRobot/issues/new/choose)
 - [Changelog](/CHANGELOG.md)
 
 ### Credits
