@@ -4,7 +4,7 @@
 * [[Beta Version]]
 * [[Node Version]]
 * [[Uninstallation]]
-* [[Room By Room Setup]]
+* [[Room By Room]]
 
 **Features**
 * [Supported Devices](https://github.com/bloomkd46/homebridge-iRobot#supported-devices)
