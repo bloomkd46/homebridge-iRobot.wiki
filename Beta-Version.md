@@ -38,7 +38,7 @@ These commands will only work if you are using a platform that installs plugins 
 To install the beta, run the following command in your Homebridge terminal. 
 
 ```bash
-sudo npm install homebridge-meross@beta -g
+sudo npm install homebridge-irobot@beta -g
 ```
 
 To revert back to the stable version, run the following command in your Homebridge terminal.
