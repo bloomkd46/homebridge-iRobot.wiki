@@ -53,7 +53,6 @@ Homebridge plugin to integrate iRobot Roombas into HomeKit
 
 ### Help/About
 
-- [[Common Errors]]
 - [Support Request](https://github.com/bloomkd46/homebridge-iRobot/issues/new/choose)
 - [Changelog](/CHANGELOG.md)
 
