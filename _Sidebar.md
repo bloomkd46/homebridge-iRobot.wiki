@@ -7,8 +7,6 @@
 
 **Features**
 * [Supported Devices](https://github.com/bloomkd46/homebridge-iRobot#supported-devices)
-* [[Cloud Control]]
-* [[Local Control]]
 
 **Help/About**
 
